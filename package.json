@@ -1,0 +1,29 @@
+{
+  "name": "novanovelreader",
+  "version": "1.0.0",
+  "description": "终端交互式小说阅读器",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "Nova": "./bin/Nova.mjs",
+    "nova": "./bin/Nova.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "Nova": "node ./src/cli.js",
+    "smoke": "node ./scripts/smoke.mjs"
+  },
+  "keywords": [
+    "cli",
+    "novel",
+    "reader"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cheerio": "^1.0.0",
+    "inquirer": "^9.3.7",
+    "wrap-ansi": "^9.0.0"
+  }
+}

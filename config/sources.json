@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "id": "alicesw",
+      "name": "爱丽丝书屋",
+      "module": "./sources/alicesw.js",
+      "baseUrl": "https://www.alicesw.com/"
+    }
+  ]
+}
